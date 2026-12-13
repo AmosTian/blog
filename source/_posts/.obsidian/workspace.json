@@ -4,18 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "cb72fb1c574e65b8",
+        "id": "3891fcc6fee0f0d1",
         "type": "tabs",
         "children": [
           {
-            "id": "7657c6c31b4f54b1",
+            "id": "19eac0e53a13084c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "menu.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "6dc8d10f95af0aa4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "6-运维/4-存储配置/scsi.md",
+                "mode": "source",
+                "source": false
+              }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -39,12 +56,22 @@
             }
           },
           {
+            "id": "931f6665decbd473",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "6-运维/4-存储配置/scsi.md"
+              }
+            }
+          },
+          {
             "id": "dc5e0124d3851bcd",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "targetcli块设备",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -61,7 +88,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -81,10 +109,11 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "6-运维/4-存储配置/scsi.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
@@ -97,6 +126,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "6-运维/4-存储配置/scsi.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -111,14 +141,6 @@
                 "sortOrder": "frequency",
                 "useHierarchy": true
               }
-            }
-          },
-          {
-            "id": "931f6665decbd473",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {}
             }
           }
         ]
@@ -138,6 +160,29 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "7657c6c31b4f54b1",
-  "lastOpenFiles": []
+  "active": "6dc8d10f95af0aa4",
+  "lastOpenFiles": [
+    "6-运维/5-测试工具/cgroup.md",
+    "menu.md",
+    "6-运维/4-存储配置/Ceph/13.参数/参数注解/3-mgr相关参数分析.md",
+    "8-Linux/鸟哥Linux基础/4.存储管理.md",
+    "8-Linux/鸟哥Linux基础/3.Linux文件系统.md",
+    "6-运维/2-网络配置.md",
+    "6-运维/1-系统环境/2-网络配置.md",
+    "6-运维/5-测试工具/vdbench.md",
+    "6-运维/4-存储配置/vdbench.md",
+    "8-Linux/鸟哥Linux基础/4.存储管理/image-20240811165828430-17233684629615.png",
+    "6-运维/1-系统环境/0-VMware安装系统.md",
+    "4-编程语言/3-Python数据分析/0-北理数据分析.md",
+    "未命名.base",
+    "8-Linux/鸟哥Linux基础/2.用户接口.md",
+    "8-Linux/鸟哥Linux基础/1.Linux简介、安装、简单使用.md",
+    "8-Linux/鸟哥Linux基础/1-Linux.md",
+    "8-Linux/鸟哥Linux基础/2.Linux文件系统.md",
+    "未命名.md",
+    "未命名",
+    "6-运维/4-存储配置/Ceph手册/2-安装.md",
+    "6-运维/4-存储配置/Ceph手册/参数注解/2-OSD相关参数分析.md",
+    "6-运维/4-存储配置/Ceph手册/参数注解/1-mon相关参数分析.md"
+  ]
 }

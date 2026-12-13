@@ -7,7 +7,7 @@ jump_dir = [
     "menu.md",
     ".obsidian",
     "README.md",
-    "2-本科.md",
+    "2-来时路.md",
     "build_menu.py",
     "skip_render_README.md",
     ".trash",

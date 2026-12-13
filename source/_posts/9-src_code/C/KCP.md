@@ -1,11 +1,11 @@
 ---
-title: KCP
+title: C源码学习——KCP
 categories:
-  - src_code
-  - C
+  - 源码
+  - C项目
 tags:
-  - src_code
-  - C
+  - 源码
+  - C项目
 mathjax: true
 date: '2025年10月31日22:14:47'
 abbrlink: 867300865

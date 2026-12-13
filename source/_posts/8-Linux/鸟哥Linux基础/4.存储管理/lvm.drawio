@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="第 1 页" id="FGIsc-QxIMLxJldUtQs5">
+    <mxGraphModel dx="773" dy="549" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CFew08dUceam8PM3A5ri-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-1" target="CFew08dUceam8PM3A5ri-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-1" value="分区&lt;br&gt;ex &amp;gt; /dev/sda1" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="161" y="340" width="99" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-2" target="CFew08dUceam8PM3A5ri-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-2" value="分区&lt;br&gt;ex &amp;gt; /dev/sda2" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="307" y="340" width="99" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-3" target="CFew08dUceam8PM3A5ri-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-3" value="分区&lt;br&gt;ex &amp;gt; /dev/sdb2" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="453" y="340" width="99" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-6" target="CFew08dUceam8PM3A5ri-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-6" value="PV&lt;br&gt;ex &amp;gt; /dev/sda1" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="161" y="279" width="99" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-7" target="CFew08dUceam8PM3A5ri-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-7" value="PV&lt;br&gt;ex &amp;gt; /dev/sda2" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="307" y="279" width="99" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-8" target="CFew08dUceam8PM3A5ri-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-8" value="PV&lt;br&gt;ex &amp;gt; /dev/sdb2" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="453" y="279" width="99" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-12" value="实际的物理分区" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="345.5" width="95" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-13" value="工具：gdisk&lt;div&gt;目标：将system ID改为8e&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="576" y="340" width="160" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-14" value="工具：pcreate，pvscan&lt;div&gt;目标：创建与查看PV&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="576" y="279" width="160" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-15" target="CFew08dUceam8PM3A5ri-22" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-15" value="VG（含多个PE）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="263.5" y="197" width="186" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-19" value="PV" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="284.5" width="95" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-20" value="VG" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="203" width="95" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-21" value="工具：vgcreate，vgdisplay&lt;div&gt;目标：以PV创建VG&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="576" y="197.5" width="160" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="CFew08dUceam8PM3A5ri-22" target="CFew08dUceam8PM3A5ri-27" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-22" value="LV（可用与格式化文件系统）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="263.5" y="129" width="186" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-23" value="VG" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="135" width="95" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-24" value="工具：lvcreate，lvdisplay&lt;div&gt;目标：从VG划分出LV&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="578" y="129.5" width="160" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-27" value="格式化后，直接挂载到Linux文件系统" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.16147058823529437;" parent="1" vertex="1">
+          <mxGeometry x="228.5" y="49" width="256" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-29" value="文件系统使用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="56.5" width="95" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CFew08dUceam8PM3A5ri-30" value="工具：mkfs，mount&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;目标：格式化后挂载使用&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="576" y="51" width="160" height="41" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

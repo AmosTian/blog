@@ -1,6 +1,19 @@
 ---
-abbrlink: 2
+title: SCSI
+categories:
+  - 存储
+  - 块设备
+tags:
+  - 存储
+  - 块设备
+mathjax: true
+abbrlink: 347519850
+date: 2026-09-05 17:09:01
 ---
+[TOC]
+
+<!--more-->
+
 ## targetcli块设备
 
 服务端配置

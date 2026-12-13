@@ -2,10 +2,10 @@
 title: Filebench
 categories:
   - 存储
-  - 分布式存储
+  - 测试工具
 tags:
   - 存储
-  - 分布式存储
+  - 测试工具
 mathjax: true
 abbrlink: 821066227
 date: 2025-02-25 09:41:50

@@ -3,7 +3,7 @@ title: menu
 top: 10000000000000000
 mathjax: true
 date: '2025年11月30日11:18:08'
-updated: '2026年06月20日19:51:23'
+updated: '2026年11月22日20:55:11'
 abbrlink: 2097494675
 ---
 
@@ -344,6 +344,10 @@ abbrlink: 2097494675
 4. [Spring](./5-开发/3-Java/7-Java面试题/4-Spring.md)
 
 
+### 4-设计模式
+[基本概念](./5-开发/4-设计模式/基本概念.md)
+
+
 ## 6-运维
 2. [网络配置](2-网络配置.md)
 
@@ -366,40 +370,32 @@ abbrlink: 2097494675
 [磁盘分区挂载与vdbench使用](磁盘分区挂载与vdbench使用.md)
 
 
-#### Ceph原理与分析
-0. [从存储系统变迁分析Ceph方案](./6-运维/4-存储配置/Ceph原理与分析/0.从存储系统变迁分析Ceph方案.md)
+#### Ceph
+0. [从存储系统变迁分析Ceph方案](0.从存储系统变迁分析Ceph方案.md)
 
-1. [Ceph架构与组件](./6-运维/4-存储配置/Ceph原理与分析/1.Ceph架构与组件.md)
+1. [Ceph架构与组件](1.Ceph架构与组件.md)
 
-2. [libRADOS](./6-运维/4-存储配置/Ceph原理与分析/2.libRADOS.md)
+10. [性能调优](10.性能调优.md)
 
-5. [存储配置](./6-运维/4-存储配置/Ceph原理与分析/5.存储配置.md)
+11. [ceph参数配置](11.ceph参数配置.md)
 
-6. [性能调优](./6-运维/4-存储配置/Ceph原理与分析/6.性能调优.md)
+12. [常见问题](12.常见问题.md)
 
-8. [常见问题](./6-运维/4-存储配置/Ceph原理与分析/8.常见问题.md)
+2. [libRADOS](2.libRADOS.md)
 
-9. [ceph参数配置](./6-运维/4-存储配置/Ceph原理与分析/9.ceph参数配置.md)
+3. [Monitor](3-Monitor.md)
 
-3. [Monitor](./6-运维/4-存储配置/Ceph原理与分析/3-Monitor.md)
+4. [OSD](4-OSD.md)
 
-4. [OSD](./6-运维/4-存储配置/Ceph原理与分析/4-OSD.md)
+5. [BlueStore](5-BlueStore.md)
 
-5. [BlueStore](./6-运维/4-存储配置/Ceph原理与分析/5-BlueStore.md)
+6. [ceph集群安装与部署](6-ceph集群安装与部署.md)
 
-7. [基准测试与性能数据监控](./6-运维/4-存储配置/Ceph原理与分析/7-基准测试与性能数据监控.md)
+7. [Ceph操作及管理](7.Ceph操作及管理.md)
 
+8. [存储配置](8.存储配置.md)
 
-#### Ceph手册
-1. [Ceph介绍](1-Ceph介绍.md)
-
-2. [安装](2-安装.md)
-
-3. [cephadm](3-cephadm.md)
-
-4. [存储服务配置](4-存储服务配置.md)
-
-5. [Ceph操作及管理](5-Ceph操作及管理.md)
+9. [基准测试与性能数据监控](9-基准测试与性能数据监控.md)
 
 [ceph-Quincy-版本部署](ceph-Quincy-版本部署.md)
 
@@ -407,25 +403,25 @@ abbrlink: 2097494675
 
 [perf](perf.md)
 
-[故障处理](故障处理.md)
+
+##### 13.参数
+
+###### Ceph存储集群
+0. [存储集群综述](./6-运维/4-存储配置/Ceph/13.参数/Ceph存储集群/0-存储集群综述.md)
+
+1. [存储集群通用配置](./6-运维/4-存储配置/Ceph/13.参数/Ceph存储集群/1-存储集群通用配置.md)
+
+2. [存储集群进阶配置](./6-运维/4-存储配置/Ceph/13.参数/Ceph存储集群/2-存储集群进阶配置.md)
 
 
-##### 参数注解
-[CephFS](./6-运维/4-存储配置/Ceph手册/参数注解/CephFS.md)
+###### 参数注解
+[CephFS](./6-运维/4-存储配置/Ceph/13.参数/参数注解/CephFS.md)
 
-1. [mon相关参数分析](./6-运维/4-存储配置/Ceph手册/参数注解/1-mon相关参数分析.md)
+1. [mon相关参数分析](./6-运维/4-存储配置/Ceph/13.参数/参数注解/1-mon相关参数分析.md)
 
-2. [OSD相关参数分析](./6-运维/4-存储配置/Ceph手册/参数注解/2-OSD相关参数分析.md)
+2. [OSD相关参数分析](./6-运维/4-存储配置/Ceph/13.参数/参数注解/2-OSD相关参数分析.md)
 
-3. [mgr相关参数分析](./6-运维/4-存储配置/Ceph手册/参数注解/3-mgr相关参数分析.md)
-
-
-##### 6-Ceph存储集群
-0. [存储集群综述](./6-运维/4-存储配置/Ceph手册/6-Ceph存储集群/0-存储集群综述.md)
-
-1. [存储集群通用配置](./6-运维/4-存储配置/Ceph手册/6-Ceph存储集群/1-存储集群通用配置.md)
-
-2. [存储集群进阶配置](./6-运维/4-存储配置/Ceph手册/6-Ceph存储集群/2-存储集群进阶配置.md)
+3. [mgr相关参数分析](./6-运维/4-存储配置/Ceph/13.参数/参数注解/3-mgr相关参数分析.md)
 
 
 #### 对象存储
@@ -437,8 +433,12 @@ abbrlink: 2097494675
 
 [nfs-ganesha配置](./6-运维/4-存储配置/文件存储/nfs-ganesha配置.md)
 
+[win7-nfs](./6-运维/4-存储配置/文件存储/win7-nfs.md)
+
 
 ### 5-测试工具
+[cgroup](./6-运维/5-测试工具/cgroup.md)
+
 [Filebench](./6-运维/5-测试工具/Filebench.md)
 
 [fio](./6-运维/5-测试工具/fio.md)
@@ -558,30 +558,38 @@ abbrlink: 2097494675
 
 ## 8-Linux
 
-### linux
-[Linux](./8-Linux/linux/Linux.md)
-
-
 ### Linux系统编程
+[性能排查工具](./8-Linux/Linux系统编程/性能排查工具.md)
+
 [系统调用](./8-Linux/Linux系统编程/系统调用.md)
+
+
+### 内核
+[写IO](./8-Linux/内核/写IO.md)
 
 
 ### 鸟哥Linux基础
 1. [Linux简介、安装、简单使用](./8-Linux/鸟哥Linux基础/1.Linux简介、安装、简单使用.md)
 
-2. [Linux文件系统](./8-Linux/鸟哥Linux基础/2.Linux文件系统.md)
+2. [用户接口](./8-Linux/鸟哥Linux基础/2.用户接口.md)
 
-3. [Vim与Shell_script](./8-Linux/鸟哥Linux基础/3.Vim与Shell_script.md)
+3. [Linux文件系统](./8-Linux/鸟哥Linux基础/3.Linux文件系统.md)
 
-[远程操作](./8-Linux/鸟哥Linux基础/远程操作.md)
+4. [存储管理](./8-Linux/鸟哥Linux基础/4.存储管理.md)
 
-1. [Linux](./8-Linux/鸟哥Linux基础/1-Linux.md)
+5. [用户管理](./8-Linux/鸟哥Linux基础/5.用户管理.md)
+
+6. [进程管理](./8-Linux/鸟哥Linux基础/6.进程管理.md)
+
+7. [系统管理](./8-Linux/鸟哥Linux基础/7.系统管理.md)
 
 
 ## 9-src_code
 
 ### C
 [KCP](./9-src_code/C/KCP.md)
+
+[Webserver](./9-src_code/C/Webserver.md)
 
 
 ## 10-随笔

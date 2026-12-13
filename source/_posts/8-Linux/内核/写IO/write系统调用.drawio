@@ -1,0 +1,117 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="第 1 页" id="tLbO2reWzFC5aBaxrgMK">
+    <mxGraphModel dx="1410" dy="833" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-1" value="write(fd, buf, count)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="218" y="158.5" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-3" value="用户态" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="33" y="164" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-4" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="12" y="222.5" as="sourcePoint" />
+            <mxPoint x="530" y="222.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="y_mdg_5gqDBYeIDBvPf0-7" target="y_mdg_5gqDBYeIDBvPf0-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-7" value="_x64_sys_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="218" y="237" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-8" value="ksys_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="364" y="237" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="y_mdg_5gqDBYeIDBvPf0-11" target="y_mdg_5gqDBYeIDBvPf0-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-11" value="vfs_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="218" y="312" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-13" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="213" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-15" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="289" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="y_mdg_5gqDBYeIDBvPf0-16" target="y_mdg_5gqDBYeIDBvPf0-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-16" value="new_sync_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="364" y="312" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-18" value="do_iter_readv_writev()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="507" y="312" width="123" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-20" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="360" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="y_mdg_5gqDBYeIDBvPf0-21" target="y_mdg_5gqDBYeIDBvPf0-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-21" value="vfs_iter_write" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="218" y="383" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-22" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="463" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-27" value="rw_verify_area + inode锁+冻结保护" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="312" y="433" width="205" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-28" value="file-&amp;gt;f_op-&amp;gt;write_iter = generic_file_write_iter" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="148" y="483" width="260" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" target="y_mdg_5gqDBYeIDBvPf0-30">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="278" y="527" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-30" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="566" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-31" value="分支：ODIRECT？是，DIO；否，buffered" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="312" y="533" width="243" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="y_mdg_5gqDBYeIDBvPf0-32" target="y_mdg_5gqDBYeIDBvPf0-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-32" value="generic_file_buffered_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="586" width="176" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-33" value="do_generic_file_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="413" y="586" width="176" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-36" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="631" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-37" value="generic_perform_write()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="651" width="176" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-38" value="核心：逐页&amp;nbsp;找页/分配/拷贝/标脏" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="402" y="662" width="188" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-39" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.merge_or_storage;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="264" y="696" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-40" value="返回写入字节数，回用户态" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="184" y="729" width="188" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-41" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="19" y="723" as="sourcePoint" />
+            <mxPoint x="537" y="723" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-42" value="用户态" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="33" y="729" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y_mdg_5gqDBYeIDBvPf0-43" value="内核态" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="33" y="433" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
